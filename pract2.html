@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Table Example</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        table{
+            border-collapse: collapse;
+            width: 60%;
+        }
+
+        th, td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        img{
+            width: 150px;
+            height: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Web Page with Image, Hyperlink and Nested Table</h2>
+
+    <!-- Main Table -->
+    <table>
+
+        <tr>
+            <th>Image</th>
+            <th>Hyperlink</th>
+            <th>Nested Table</th>
+        </tr>
+
+        <tr>
+
+            <!-- Image -->
+            <td>
+                <img src="https://via.placeholder.com/150"
+                     alt="Sample Image">
+            </td>
+
+            <!-- Hyperlink -->
+            <td>
+                <a href="https://www.google.com" target="_blank">
+                    Visit Google
+                </a>
+            </td>
+
+            <!-- Nested Table -->
+            <td>
+
+                <table>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul</td>
+                        <td>20</td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya</td>
+                        <td>21</td>
+                    </tr>
+
+                </table>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</body>
+</html>
